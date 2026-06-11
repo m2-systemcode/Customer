@@ -1,0 +1,21 @@
+{
+    "name": "systemcode/customer",
+    "description": "Shared customer form templates with extension hooks for SystemCode modules.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": [
+        "OSL-3.0"
+    ],
+    "require": {
+        "systemcode/base": "^2.0",
+        "magento/module-customer": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "SystemCode\\Customer\\": ""
+        }
+    }
+}
